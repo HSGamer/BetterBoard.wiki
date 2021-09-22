@@ -6,9 +6,10 @@
 ## First Played
 * **The format**
 ```yaml
-first-played: ""
+first-played: <true/false>
 ```
 * This condition will check if the player has not played before
+* If you set this value to `false`, then it'll check the opposite (if the player has played before)
 ## Expression
 * **The format**
 ```yaml
