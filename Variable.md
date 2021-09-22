@@ -2,6 +2,8 @@
 * Variable (or sometimes Placeholder) is a special string that will be replaced to a value that is relative to the player.
 * Variables can be seen as the string inside curly brackets `{}`. We will see some of these variables in the next section.
 * You can use variables in your text by putting them in curly brackets. For example, `Hello {player}!` will say hello to the player, with `{player}` replaced to the player's name.
+* You can also use [PlaceholderAPI's placeholders](https://www.spigotmc.org/resources/placeholderapi.6245/) as variables, simply by using its format (`%player_name%` for the player's name, etc).
+
 # Built-in variables
 * `{player}` returns the player's name
 * `{uuid}` returns the unique id of the player
