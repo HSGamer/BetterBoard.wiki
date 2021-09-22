@@ -8,6 +8,6 @@ update:
   async: true
 
 # The list of board providers in order
-# The plugin will check the providers in this ordered list before others
+# The plugin will load the providers in this ordered list before others
 priority-providers: []
 ```
