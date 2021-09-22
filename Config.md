@@ -9,5 +9,8 @@ update:
 
 # The list of board providers in order
 # The plugin will load the providers in this ordered list before others
+#priority-providers:
+#- first_board.yml
+#- default.yml
 priority-providers: []
 ```
