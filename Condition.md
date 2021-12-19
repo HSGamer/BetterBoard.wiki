@@ -23,6 +23,7 @@ expression:
 ...
 ```
 * This condition will check if the player meets some certain `<expression>`
+* [How to make an expression](https://github.com/BetterGUI-MC/BetterGUI/wiki/Expression-&-Condition)
 ## Level
 * **The format**
 ```yaml
