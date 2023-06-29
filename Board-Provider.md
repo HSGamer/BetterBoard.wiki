@@ -142,3 +142,20 @@ lines:
   update: 20
   async: true
 ```
+
+# Use [MiniMessage](https://docs.advntr.dev/minimessage/index.html)
+
+* The built-in providers support [MiniMessage](https://docs.advntr.dev/minimessage/index.html).
+* To enable it, set `use-minimessage` to `true` in your board provider's config.
+* Example:
+```yaml
+use-minimessage: true
+title: "<rainbow><b>BetterBoard</b></rainbow>"
+lines:
+  - "<st><white>                   </white></st>"
+  - ""
+  - "<green>Hello, </green><yellow>{player}</yellow>"
+  - ""
+  - "<st><white>                   </white></st>"
+```
+* By enabling it, you can also use [MiniPlaceholders](https://modrinth.com/plugin/miniplaceholders) for the title and lines.
