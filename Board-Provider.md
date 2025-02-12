@@ -159,3 +159,21 @@ lines:
   - "<st><white>                   </white></st>"
 ```
 * By enabling it, you can also use [MiniPlaceholders](https://modrinth.com/plugin/miniplaceholders) for the title and lines.
+
+# Custom Score Text
+
+* Since 1.20.3, there is a way to set the text at the score of each line.
+* To enable the feature, first set `score-separator` to what you want to split your line into the text and the score text. Then use the separator in your `lines`
+* Example:
+```yaml
+score-separator: "||"
+title: "&c&lBetterBoard"
+lines:
+  - "&f&m             "
+  - ""
+  - "&aHello, &e{player}"
+  - "&cThis line has ||&bScore"
+  - "&cYour level is ||&e{level}"
+  - ""
+  - "&f&m             "
+```
